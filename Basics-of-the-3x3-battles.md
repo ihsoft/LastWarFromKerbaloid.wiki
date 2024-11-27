@@ -1,6 +1,6 @@
 # The Basics of 3x3 Battle Tactics
 
-## 1. In this type of battle, the side that achieves 2 wins out of 3 earns victory.
+In this type of battle, the side that achieves 2 wins out of 3 earns victory.
 
 ### What does this mean for you as the attacking party?
 - Select your two strongest squads and challenge the opponent's two weakest squads!
@@ -35,5 +35,3 @@
 - The examples above are simplified.
 - Equipment, upgrades, drones, and hero skills (e.g., air units getting a 30% damage buff against tanks) will significantly affect the outcome.
 - However, the principle of balancing squads and targeting weaknesses remains effective.
-
-### **Experiment with this strategy in the "3x3 Brawl" arena to find what works best for you!**
