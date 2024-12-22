@@ -1,1 +1,6 @@
-Welcome to the LastWarFromKerbaloid wiki!
+This Wiki is just a place to keep thoughts of someone who plays the mobile game Last War.
+
+* You can download it [here](https://play.google.com/store/apps/details?id=com.fun.lastwar.gp).
+* You can play it from PC via [BlueStacks](https://bluestacks.com/)
+  * There will be bugs and crashes.
+  * You would be able to setup a wider screen.
