@@ -9,8 +9,6 @@ This document is related to a situation when your server is invading another ser
 
 # Things to know
 
-__TBD__: more skill is needed. Only basic things are stated.
-
 * All the battle for the capitol happens in the "mud" in the center of the map.
 * You cannot arbitrary change the target of your squad when it's on the mud. You can only cancel the attack and recall.
 * All the troops move slowly in the mud. The speed is equal to everyone, not affected by any tech or buff. __TBD: verify this fact__.
