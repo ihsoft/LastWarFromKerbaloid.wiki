@@ -42,5 +42,11 @@ If your base is weaker than the most of the defenders, don't get into the action
   * If you're lv26 and your target is lv30, they will be like "meh", and awaiting you with their third squad. You won't make any influence to the battle this way. But you will get some score due to the killed squad. Your squad.
   * Check the target base level, power and kills number.
     * Power 200M+ will likely mean T10 units. If you don't have them, don't attack. You would not make a scratch on such a base.
-    * More than 2 levels difference between you and the target may mean you have different troops levels (level 30 is an exception, see in addendum). You would not scare anyone if that's the case. Sending spam is OK.
+    * More than 2 levels difference between you and the target may mean you have different troops levels (level 30 is an exception, see in addendum A). You would not scare anyone if that's the case. Sending spam is OK.
     * Too many kills in stats means the player knows how to do PvP. Regardless to all the other stats, I'd suggest sending only spam to the high ranked PvP players (kills above 2M). I saw players with level 27 who were beating level 30 players. It's not common, but it happens. Especially if the nickname of the target base is written with non-latin letters.
+
+# Addendum A: HQ level 30 and the T10 units
+
+Up to the troops of level 9, it's pretty straightforward. You increase the HQ level and get the higher level troops at some milestones. It's not the case for the T10 (level 10) units. If you got HQ 30, it only gives your a possibility to build T10 units in the Dril Ground. However, to unlock it, you need to research a big tech branch. And it takes many billions of gold. That being said, if you see a level 30 base, it not necessarily have T10 units. But if it does, you will get real troubles!
+
+How to verify if the enemy has T10? The only reliable way is to start a fight. Otherwise, check the power. Even though it's a very volatile thing, T10 bases are usually at the 200M+ mark.
