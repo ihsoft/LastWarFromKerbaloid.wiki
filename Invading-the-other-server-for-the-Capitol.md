@@ -51,7 +51,7 @@ If your base is weaker than the most of the defenders, don't get into the action
 
 # Tactics for a strong base
 
-TBD: write this section when I have one.
+TBD: I will write this section when I have a high power base.
 
 # Addendum A: HQ level 30 and the T10 units
 
