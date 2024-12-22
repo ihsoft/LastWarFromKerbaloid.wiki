@@ -26,6 +26,10 @@ If your base is weaker than the most of the defenders, don't get into the action
      * It's a __very dangerous strategy__, but it can give good results due to enemy can have heavy casualties.
      * This strategy assumes __micro control__.
      * If you cannot give at least 50% damage to the attacker - retreat.
+* Hit and run.
+  * Aa a weaker opponent to those who attack/defend the capitol, you cannot survive in defense.
+  * When being under attack, let the attacking force to come as close to you as possible... and escape! Since you're invading the other server, you always have an option "back to the home server". It's never on cooldown.
+  * If you're rich, buy the advanced teleporters (VIP, Diamonds, or alliance stores). Use the random teleporters (from the alliance store) to escape and the advanced teleporters to jump in to the battle.
 * Teleport at the right distance.
   * Never teleport close to the rival bases! They will send a lot of attacking forces to you and you'll get zeroed in no time.
   * Don't stay too far from the battle, since in this case you won't make much influence on it.
