@@ -19,15 +19,23 @@ This document is related to a situation when your server is invading another ser
 
 If your base is weaker than the most of the defenders, don't get into the action! You'll be zeroed in no time. You can only execute a _support function_ in this case. What is it? You need to distract the big rival players from their main objective: killing the attacking bases of your friends. Let the whales of your server doing their job, do _your_ job: keep the rival whales busy!
 
-* NO SQUADS ON THE WALL!!! A whale comes and you leave the competition.
-  * _Special case_. If you know who are approaching you, then you can try catching them.
-     * It's a __very dangerous strategy__, but it can give good results due to enemy can have heavy casualties.
-     * This strategy assumes __micro control__.
-     * If you cannot give at least 50% damage to the attacker - retreat.
-* Hit and run.
-  * As a weaker opponent to those who attack/defend the capitol, you cannot survive in defense.
-  * When being under attack, let the attacking force to come as close to you as possible... and escape! Since you're invading the other server, you always have an option "back to the home server". It's never on cooldown.
-  * If you're rich, buy the advanced teleporters (VIP, Diamonds, or alliance stores). Use the random teleporters (from the alliance store) to escape and the advanced teleporters to jump back into the battle. Keep in mind that this things don't work if you have any troops outside the base. The "back to home server" options works always.
+## No squads on the wall!
+
+A whale comes and you leave the competition. Never ever keep the troops on the wall. Except the case you want to (see below!).
+
+* _Special case_. If you know who are approaching you, then you can try catching them.
+   * It's a __very dangerous strategy__, but it can give good results due to enemy can have heavy casualties.
+   * This strategy assumes __micro control__.
+   * If you cannot give at least 50% damage to the attacker - retreat.
+
+## Hit and run
+
+* As a weaker opponent to those who attack/defend the capitol, you cannot survive in defense.
+* When being under attack, let the attacking force to come as close to you as possible... and escape! Since you're invading the other server, you always have an option "back to the home server". It's never on cooldown.
+* If you're rich, buy the advanced teleporters (VIP, Diamonds, or alliance stores). Use the random teleporters (from the alliance store) to escape and the advanced teleporters to jump back into the battle. Keep in mind that this things don't work if you have any troops outside the base. The "back to home server" options works always.
+
+## TBD
+
 * Teleport at the right distance.
   * Never teleport close to the rival bases! They will send a lot of attacking forces to you and you'll get zeroed in no time.
   * Don't stay too far from the battle, since in this case you won't make much influence on it.
