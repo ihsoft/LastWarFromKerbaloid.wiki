@@ -39,7 +39,7 @@ If your base is weaker than the most of the defenders, don't get into the action
   * CHEAT: In such big battles, the performance mode kicks-in in the app. In this mode, you cannot see the squads composition - you see just a single hero icon. You can send out teams, consisting of just one low power hero, and the enemy would not know if it's a real attack or just a spam. You save troops on unsuccessful attacks, but if no one was in defense - you get a low cost score (10k base structure damage).
   * CHEAT: The bullet above fully applies to you. The troops that are coming for you can be just a spam.
 * Properly choose the attack target.
-  * If you're lv26 and your target is lv30m, they will be like "meh", and awaiting you with their third squad. You won't make any influence to the battle this way. But you will get some score due to the killed squad. Your squad.
+  * If you're lv26 and your target is lv30, they will be like "meh", and awaiting you with their third squad. You won't make any influence to the battle this way. But you will get some score due to the killed squad. Your squad.
   * Check the target base level, power and kills number.
     * Power 200M+ will likely mean T10 units. If you don't have them, don't attack. You would not make a scratch on such a base.
     * More than 2 levels difference between you and the target may mean you have different troops levels (level 30 is an exception, see in addendum). You would not scare anyone if that's the case. Sending spam is OK.
