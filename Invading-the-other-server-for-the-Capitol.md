@@ -49,6 +49,10 @@ If your base is weaker than the most of the defenders, don't get into the action
     * More than 2 levels difference between you and the target may mean you have different troops levels (level 30 is an exception, see in addendum A). You would not scare anyone if that's the case. Sending spam is OK.
     * Too many kills in stats means the player knows how to do PvP. Regardless to all the other stats, I'd suggest sending only spam to the high ranked PvP players (kills above 2M). I saw players with level 27 who were beating level 30 players. It's not common, but it happens. Especially if the nickname of the target base is written with non-latin letters.
 
+# Tactics for a strong base
+
+TBD: write this section when I have one.
+
 # Addendum A: HQ level 30 and the T10 units
 
 Up to the troops of level 9, it's pretty straightforward. You increase the HQ level and get the higher level troops at some milestones. It's not the case for the T10 (level 10) units. If you got HQ 30, it only gives your a possibility to build T10 units in the Dril Ground. However, to unlock it, you need to research a big tech branch. And it takes many billions of gold. That being said, if you see a level 30 base, it not necessarily have T10 units. But if it does, you will get real troubles!
