@@ -34,13 +34,13 @@ A whale comes and you leave the competition. Never ever keep the troops on the w
 * When being under attack, let the attacking force to come as close to you as possible... and escape! Since you're invading the other server, you always have an option "back to the home server". It's never on cooldown.
 * If you're rich, buy the advanced teleporters (VIP, Diamonds, or alliance stores). Use the random teleporters (from the alliance store) to escape and the advanced teleporters to jump back into the battle. Keep in mind that this things don't work if you have any troops outside the base. The "back to home server" options works always.
 
-## TBD
+## Teleport at the right distance
 
-* Teleport at the right distance.
   * Never teleport close to the rival bases! They will send a lot of attacking forces to you and you'll get zeroed in no time.
   * Don't stay too far from the battle, since in this case you won't make much influence on it.
   * Stay at about 30 seconds way from your primary target. It gives you enough time to escape if the target responds. On the other hand, it makes the target be under a thread since they cannot send out all their squads to the main battle.
-* Attack and expect to be attacked.
+
+## Attack and expect to be attacked
   * Just showing up is not enough. You need to make damage or threaten to do so. Both action are equally useful due to you distract the enemy from their main goal: protecting the capitol. They fight with you instead of taking cannons and attacking/reinforcing the capitol.
   * Watch out for the enemy bases teleporting close to you. It will happen pretty soon. Let them sending the troops and then escape. The more bases are sending troops to attack you, the more you helped! Those troops will spend time to travel back and forth, and they will not participate in the main battle. You're supporting, you're not fighting. Always keep it in mind.
   * Properly choose which squads go for attack and which stays for defense.
@@ -48,7 +48,8 @@ A whale comes and you leave the competition. Never ever keep the troops on the w
     * Closer to the end of the battle, the big players are either knocked out or very busy. So you will be attacked by medium to low players. Use your 2nd and 3rd squads for attacks (or send spam) and keep the 1st squad in case of an equal power player teleports near to you and you can catch him in defense (read above about all the risks!).
   * CHEAT: In such big battles, the performance mode kicks-in in the app. In this mode, you cannot see the squads composition - you see just a single hero icon. You can send out teams, consisting of just one low power hero, and the enemy would not know if it's a real attack or just a spam. You save troops on unsuccessful attacks, but if no one was in defense - you get a low cost score (10k base structure damage).
   * CHEAT: The bullet above fully applies to you. The troops that are coming for you can be just a spam.
-* Properly choose the attack target.
+
+### Properly choose the attack target
   * If you're lv26 and your target is lv30, they will be like "meh", and awaiting you with their third squad. You won't make any influence to the battle this way. But you will get some score due to the killed squad. Your squad.
   * Check the target base level, power and kills number.
     * Power 200M+ will likely mean T10 units. If you don't have them, don't attack. You would not make a scratch on such a base.
