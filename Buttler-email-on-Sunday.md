@@ -1,6 +1,6 @@
 ### Overview
 
-This email to be sent weekly every Sunday in server time (at the beginning). Top 10 people of any alliance would not need it, but the rest 90% of a regular alliance would. For starters, they won't even read it in the first week.
+This email to be sent weekly every Sunday in server time (at the day start). Top 10 people of any alliance would not need it, but the rest 90% of a regular alliance would. For starters, they won't even read it in the first week.
 
 * Not all of the events are active every week. They can be even seasonal. Check caption "EVENT".
 * Everyday duty depends on the season and alliance. Check caption "EVERY DAY DUTY".
