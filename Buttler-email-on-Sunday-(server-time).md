@@ -26,4 +26,4 @@ TRAIN: Since VS is not held on Sundays, the train will be awarded to the person 
 
 TRAIN: If you got a train, please, immediately upgrade it to the gold status. For this, refresh it until it's gold. The maximum number of attempts is 5. You get it for guaranteed on the 5th attempt. If you get it sooner, you save the refresh tickets. All the investments into getting the gold train pay off very well. And keep in mind that when people see a gold train, they can choose to gift you more refresh tickets ;)
 
-FROM YOU BUTLER: Never hesitate to ask questions to any R4. We're here to help people making the progress. You can ask any question to any R4 of your choice. And since I'm a butler, you can address me ANY question or concern. I will either reply myself or find a proper person to do that.
+FROM YOUR BUTLER: Never hesitate to ask questions to any R4. We're here to help people making the progress. You can ask any question to any R4 of your choice. And since I'm a butler, you can address me ANY question or concern. I will either reply myself or find a proper person to do that.
