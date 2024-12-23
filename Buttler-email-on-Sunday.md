@@ -4,6 +4,10 @@ This email to be sent weekly every Sunday in server time (at the beginning). Top
 
 * Not all of the events are active every week. They can be even seasonal. Check caption "EVENT".
 * Everyday duty depends on the season and alliance. Check caption "EVERY DAY DUTY".
+* Consider the timezone of the alliance. A new server day on #713 starts at:
+  * UTC: 02:00
+  * Madrid, Spain: 03:00
+  * California, USA: 18:00 (winter time), 19:00 (summer time).
 
 # Sunday update (server time)
 
