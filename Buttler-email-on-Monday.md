@@ -17,7 +17,7 @@ EVERY DAY DUTY: Make the daily tasks!!! They give you drone parts and diamonds. 
 
 EVENT: Attack Code 87 boss. Do it at least 3 times to get the maximum reward.
 
-EVENT: TODAY WE HAVE 2x REWARD in the Arms Race! Max out your goal to 18 points to get
+EVENT: TODAY WE HAVE 2x REWARD in the Arms Race! Max out your goal to 18 points to get:
 * 18 pink shards
 * 4 gold shards
 * 600 diamonds
