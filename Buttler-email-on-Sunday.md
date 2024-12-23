@@ -9,7 +9,7 @@ This email to be sent weekly every Sunday in server time (at the day start). Top
   * Madrid, Spain: 03:00
   * California, USA: 18:00 (winter time), 19:00 (summer time).
 
-# Sunday update (server time)
+# Sunday update (email text)
 
 Hello, fellas! Your butler welcomes you! 8)
 
