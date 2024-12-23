@@ -1,4 +1,4 @@
-### Overview
+# Overview
 
 This email to be sent weekly every Sunday in server time (at the day start). Top 10 people of any alliance would not need it, but the rest 90% of a regular alliance would. For starters, they won't even read it in the first week.
 
