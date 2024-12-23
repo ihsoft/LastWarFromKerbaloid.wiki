@@ -31,8 +31,8 @@ TODAY'S VS:
 * Open the drone skill chips chests.
   * You can buy extra from the Campaign Store.
 * Use your stamina!
-  * You have free 100 of stamina every day. You would need extra 200 to complete the challenge and get all the three chests.
   * Complete Arms Race "Drone Boost" challenge (07:00-11:00 Madrid time).
+  * You have free 100 of stamina every day. You would need extra 200 to complete the challenge.
 * If you really need to upgrade your heroes, you can do it today. However, it's better to keep EXP for the other day.
 
 FROM YOUR BUTLER: Never hesitate to ask questions to any R4. We're here to help people making the progress. You can ask any question to any R4 of your choice. And since I'm a butler, you can address me ANY question or concern. I will either reply myself or find a proper person to do that.
