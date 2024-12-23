@@ -13,7 +13,7 @@ This email to be sent weekly every Sunday in server time (at the day start). Top
 
 Hello, fellas! Your butler welcomes you! 8)
 
-EVERY DAY DUTY: Make the daily tasks!!! They give you drone parts and diamonds. At least complete the first 3 stages, it will give you 6 drone parts. The dro drone upgrade is very important to buff up your army!
+EVERY DAY DUTY: Make the daily tasks!!! They give you drone parts and diamonds. At least complete the first 3 stages, it will give you 6 drone parts. The drone upgrade is very important to buff up your army!
 
 EVENT: Attack Code 87 boss. Do it at least 3 times to get the maximum reward.
 
