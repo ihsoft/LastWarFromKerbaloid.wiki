@@ -1,4 +1,4 @@
-This Wiki is just a place to keep thoughts of someone who plays the mobile game Last War. All the experience is based on server #713, but many things are applicable to any server,
+This Wiki is just a place to keep thoughts of someone who plays the mobile game Last War. All the experience is based on server #713, but many things are applicable to any server.
 
 * You can download the game [here](https://play.google.com/store/apps/details?id=com.fun.lastwar.gp).
 * You can play the game from PC via [BlueStacks](https://bluestacks.com/) player:
