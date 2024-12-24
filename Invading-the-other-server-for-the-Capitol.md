@@ -64,4 +64,4 @@ TBD: I will write this section when I have a high power base.
 
 Up to the troops of level 9, it's pretty straightforward. You increase the HQ level and get the higher level troops at some milestones. It's not the case for the T10 (level 10) units. If you got HQ 30, it only gives your a possibility to build T10 units in the Dril Ground. However, to unlock it, you need to research a big tech branch. And it takes many billions of gold. That being said, if you see a level 30 base, it not necessarily have T10 units. But if it does, you will get real troubles!
 
-How to verify if the enemy has T10? The only reliable way is to start a fight. Otherwise, check the power. Even though it's a very volatile thing, T10 bases are usually at the 200M+ mark.
+How to verify if the enemy has T10? The only reliable way is to start a fight. Otherwise, check the power. Even though it's a very volatile thing, T10 bases are usually at the 100M+ mark.
