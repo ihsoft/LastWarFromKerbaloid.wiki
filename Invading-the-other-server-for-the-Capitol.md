@@ -21,7 +21,7 @@ If your base is weaker than the most of the defenders, don't get into the action
 
 ## No squads on the wall!
 
-A whale comes and you leave the competition. Never ever keep the troops on the wall. Except the case you want to (see below!).
+A whale comes and you leave the competition. Never ever keep the troops on the wall.
 
 * _Special case_. If you know who are approaching you, then you can try catching them.
    * It's a __very dangerous strategy__, but it can give good results due to enemy can have heavy casualties.
