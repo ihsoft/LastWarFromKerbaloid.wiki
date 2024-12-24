@@ -52,7 +52,7 @@ A whale comes and you leave the competition. Never ever keep the troops on the w
 ### Properly choose the attack target
   * If you're lv26 and your target is lv30, they will be like "meh", and awaiting you with their third squad. You won't make any influence to the battle this way. But you will get some score due to the killed squad. Your squad.
   * Check the target base level, power and kills number.
-    * Power 200M+ will likely mean T10 units. If you don't have them, don't attack. You would not make a scratch on such a base.
+    * Power 100M+ will likely mean T10 units. If you don't have them, don't attack. You would not make a scratch on such a base.
     * More than 2 levels difference between you and the target may mean you have different troops levels (level 30 is an exception, see in addendum A). You would not scare anyone if that's the case. Sending spam is OK.
     * Too many kills in stats means the player knows how to do PvP. Regardless to all the other stats, I'd suggest sending only spam to the high ranked PvP players (kills above 2M). I saw players with level 27 who were beating level 30 players. It's not common, but it happens. Especially if the nickname of the target base is written with non-latin letters.
 
