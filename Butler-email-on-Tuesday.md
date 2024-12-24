@@ -21,5 +21,6 @@ TODAY'S VS:
 * Execute, but don't collect radar tasks. You will collect them on Wednesday for the score.
 * Spend refresh tickets to get Elite Secret Mobile Squad missions and UR trucks. This will give substantial score today.
 * Collect the completed buildings and start building new.
+  * Complete Arms Race "City Building" challenge (10:00-14:00 Madrid time).
 
 FROM YOUR BUTLER: Never hesitate to ask questions to any R4. We're here to help people making the progress. You can ask any question to any R4 of your choice. And since I'm a butler, you can address me ANY question or concern. I will either reply myself or find a proper person to do that.
