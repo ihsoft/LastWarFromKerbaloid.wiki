@@ -15,7 +15,7 @@ Hello, fellas! Your butler welcomes you! 8)
 
 EVERY DAY DUTY: Make the daily tasks. They give you drone parts and diamonds. At least complete the first 3 stages, it will give you 6 drone parts. The drone upgrade is very important to buff up your army!
 
-EVENT: Today we hunt for the doom walkers. Find and atatck as many as you can. There are server wide and individual rewards. This event will make it hard for you to complete the radar task (kill a doom walker), so consider completing it during the off hours.
+EVENT: Today we hunt for the doom walkers. Find and attack as many as you can. There are server wide and individual rewards. This event will make it hard for you to complete the radar task (kill a doom walker), so consider completing it during the off hours.
 
 EVENT: Note the Frontline Breakthrough challenge today. Even if you don't want to play it, enter the challenge at least 3 times. You can just fail immediately if you want, it will give you the participation reward anyway. Don't miss out on this reward.
 
