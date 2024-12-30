@@ -36,15 +36,11 @@ FROM YOUR BUTLER: Never hesitate to ask questions to any R4. We're here to help 
 
 Hello, fellas! Your butler welcomes you! 8)
 
-EVERY DAY DUTY: Make the daily tasks!!! They give you drone parts and diamonds. At least complete the first 3 stages, it will give you 6 drone parts. The drone upgrade is very important to buff up your army!
+EVERY DAY DUTY: Make the daily tasks. They give you drone parts and diamonds. At least complete the first 3 stages, it will give you 6 drone parts. The drone upgrade is very important to buff up your army!
 
 EVENT: Attack Code 87 boss. Do it at least 3 times to get the maximum reward.
 
-EVENT: TODAY WE HAVE 2x REWARD in the Arms Race! Max out your goal to 18 points to get:
-* 18 pink shards
-* 4 gold shards
-* 600 diamonds
-* 20 hero tickets
+EVENT: Today we have Winter Storm Battelfield. Try to win 3 times and you will get 10k of honor points. These points are essential for upgrading the gear.
 
 TODAY'S VS:
 * Collect all radar tasks from Sunday. Execute and collect radar tasks during the day.
