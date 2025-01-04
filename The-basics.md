@@ -6,7 +6,7 @@ This section just gives the main context on the game. It will be useful for the 
 
 Every day you can send some squads to execute "secret missions". Upon completion, you get resource, gear, and shards. You can send your squads, and plunder other players sites. In the latter case, you get a part of the task reward.
 
-There are two kinds of tasks: _normal_ and _premium_. The _premium_ tasks give agout 3x more reward at the same level.
+There are two kinds of tasks: _normal_ and _premium_. The _premium_ tasks give about 3x more reward at the same level.
 
 ![image](https://github.com/user-attachments/assets/f17de5fe-87ef-457d-9635-80ba8f3cde03)
 ![image](https://github.com/user-attachments/assets/65f72db3-ddc3-410b-baef-62ec12f43986)
