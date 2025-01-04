@@ -8,8 +8,8 @@ Every day you can send some squads to execute "secret missions". Upon completion
 
 There are two kinds of tasks: _normal_ and _premium_. The _premium_ tasks give agout 3x more reward at the same level.
 
-![image](https://github.com/user-attachments/assets/ebd07b64-52f1-4611-969c-dc562c491965)
-![image](https://github.com/user-attachments/assets/c297d319-5f14-4de4-8127-ef179b104b36)
+![image](https://github.com/user-attachments/assets/f17de5fe-87ef-457d-9635-80ba8f3cde03)
+![image](https://github.com/user-attachments/assets/65f72db3-ddc3-410b-baef-62ec12f43986)
 
 # Sending squads to the mission
 
