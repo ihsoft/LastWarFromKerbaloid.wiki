@@ -21,10 +21,10 @@ There are two kinds of tasks: _normal_ and _premium_. The _premium_ tasks give a
   * Not guaranteed, but in general you may need 4-5 refreshes to get at least one gold task. It's all random: you can get it in the first refresh, or spend 8 attempts and get nothing.
   * When you reach level 27 of HQ, you get a special option: "Mega Refresh". It will give you the gold tasks guaranteed! However, it will cost you 4 refresh tokens per a task, or diamonds if you don't have the tokens.
     * I'd recommend do manual refreshes until you have 3-4 tasks left. Then, use the Mega Mode: 3 tasks = 12 refresh tokens.
-* Everyone will see your secret mission site ("secret", hehe). Once the task is completed (you will see the duration when sending the troops), anyone can plunder it.
+* Everyone will see your secret mission site ("secret", my ass). Once the task is completed (you will see the duration when sending the troops), anyone can plunder it.
   * It's _your_ responsibility to claim the task at time to not allow it to be plundered!
   * If you're online, you can "Claim" the task in a split of a second after it's completed. This way, nobody can plunder it. Except if they have faster fingers ;)
-  * You teammates can assist and complete the task for you. However, you never now if there are people with fast fingers around, so it's a backup option.
+  * You teammates can assist and complete the task for you. However, you never know if there are people with fast fingers around, so it's a backup option.
 
 There are days in the VS challenge when you get extra points for scheduling our the gold missions. Collect the refresh tokens and spend them wisely. I'd suggest to _always_ have a reserve of ~20 refresh tokens. Whatever is over it, spend it as you wish.
 
