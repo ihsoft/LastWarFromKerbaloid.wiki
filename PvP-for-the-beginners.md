@@ -5,7 +5,7 @@ The first thing to state: loosing in a PvP battle is never a shame. It's an hono
 If you choose to go PvP, the most important thing: **NEVER EVER** have troops at the wall. It's a way to loose miserably in just 20-30 seconds. You do it _once_, and you're done for the whole week until you can restore your troops. Every Friday, hundreds of players loose their armies due to this mistake. In fact, during your PvP hunt, you will be getting kill score on those people.
 
 Some hints:
-1. Never attack the bases directly! Go to a distant resource tile (you get 2x to the speed) so that the path is nearby to the target base. When your squad is passing by, start the attack. The victim won't have much time to react since it happens in seconds.
+1. Never attack the bases directly! Go to a distant resource tile (you get 2x to the speed) so that the path is nearby to the target base. When your squad is passing by, start the attack. The victim won't have much time to react since it happens in seconds. Keep in mind that the whole foe alliance will see a notification about your attack. So keep this time as short as possible to make it hard to track you.
 2. Teleport at some distance from the target bases. They should not see you in their normal view. If they see, you're doomed.
 3. Before starting the attack, go to a random resource tile which is distant from your base. It will give you a benefit on the first strike - the enemy will see a path to that tile as you're approaching the target. However, once the attack is over, they WILL see your actual location. And you will need to escape!
 4. Measure the time! Once you revealed yourself (first strike), you have at most 30 seconds before their "whales" will come for you. Don't wait! Attack, get score, escape!
