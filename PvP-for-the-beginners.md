@@ -2,7 +2,7 @@ _DRAFT!_
 
 The first thing to state: loosing in a PvP battle is never a shame. It's an honor that you've gone for it! Loosing and winning is a part of this game. Don't measure your success by this. If you do PvP, then you're already above 90% of the people on your server. Do what you have to do and what happens, happens. You will win. And you will loose. This is PvP. If you get the fun from the _process_, then you're at the right place! If you 're looking for _the result_, you may find better places.
 
-If you choose to go PvP, the most important thing: **NEVER EVER** have troops at the wall. It's a way to loose miserably in just 20-30 seconds. You do it _once_, and you're done for the whole week until you can restore your troops. I zero people on this every week. I got myself zeroed like this at least twice. Don't be stupid like us! You go for PvP, you remove the squads from the wall.
+If you choose to go PvP, the most important thing: **NEVER EVER** have troops at the wall. It's a way to loose miserably in just 20-30 seconds. You do it _once_, and you're done for the whole week until you can restore your troops. Every Friday, hundreds of players loose their armies due to this mistake.
 
 Some hints:
 1. Never attack the bases directly! Go to a distant resource tile (you get 2x to the speed) so that the path is nearby to the target base. When your squad is passing by, start the attack. The victim won't have much time to react since it happens in seconds.
